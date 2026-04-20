@@ -1,0 +1,11 @@
+{
+  "id": "Sts2AgentBridge",
+  "name": "STS2 Agent Bridge",
+  "author": "River",
+  "description": "Exports live Slay the Spire 2 run state as structured JSON and accepts local terminal commands for agent-driven actions.",
+  "version": "v0.1.0",
+  "has_pck": true,
+  "has_dll": true,
+  "dependencies": ["BaseLib"],
+  "affects_gameplay": true
+}
